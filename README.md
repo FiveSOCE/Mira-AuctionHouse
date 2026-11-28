@@ -1,16 +1,15 @@
 # MiraAuctionHouse
 
-## Compatibility editions (in development)
+## Downloads and compatibility
 
-The plugin now has separate compatibility source branches and CI workflows:
-
-| Server version | Source branch | Expected JAR name | Release |
+| Server target | Java | Release artifact | Download |
 | --- | --- | --- | --- |
-| Paper 1.18.2 / Java 17 | [compat/1.18.2](https://github.com/FiveSOCE/Mira-AuctionHouse/tree/compat/1.18.2) | `MiraAuctionHouse_1.18.2.jar` | [Legacy releases](https://github.com/FiveSOCE/Mira-AuctionHouse/releases/tag/v0.1.6-paper-1.18.2) |
-| Paper 1.21.11 through 26.2 | [compat/modern-1.21.11-26.2](https://github.com/FiveSOCE/Mira-AuctionHouse/tree/compat/modern-1.21.11-26.2) | `MiraAuctionHouse_1.21.11-26.2.jar` | [Modern releases](https://github.com/FiveSOCE/Mira-AuctionHouse/releases/tag/v0.1.6-paper-1.21.11-26.2) |
+| **Paper 1.18.2** | 17 | No version-named release JAR verified | [Browse 1.18.2 GitHub Actions builds](https://github.com/FiveSOCE/Mira-AuctionHouse/actions) |
+| **Paper 1.21.11–26.2** | 21 baseline; Paper 26.2 may require Java 25 | No modern release JAR verified | [Browse releases](https://github.com/FiveSOCE/Mira-AuctionHouse/releases) |
 
-**Important:** Those release links are targets for automated publication after successful compatibility builds, not a guarantee that the builds have passed or assets are available yet. The existing v0.1.6 JAR below remains a modern-only release. Vault plus an economy provider are required.
+**Release status:** The direct 1.18.2 download is not currently verified as a published release asset. Check the CI artifact from a successful 1.18.2 run instead of installing a JAR intended for another version. Do not assume successful CI means gameplay support.
 
+[Legacy source](https://github.com/FiveSOCE/Mira-AuctionHouse/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Mira-AuctionHouse) · [All releases](https://github.com/FiveSOCE/Mira-AuctionHouse/releases)
 
 ## Download
 
