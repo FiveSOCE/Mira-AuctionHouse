@@ -27,3 +27,33 @@ permissions:
     default: op
   miraauctionhouse.noexpiry:
     default: op
+  valkyriaauctionhouse.use:
+    description: Project Valkyria permission compatibility alias.
+    default: true
+    children:
+      miraauctionhouse.use: true
+  valkyriaauctionhouse.sell:
+    description: Project Valkyria permission compatibility alias.
+    default: true
+    children:
+      miraauctionhouse.sell: true
+  valkyriaauctionhouse.buy:
+    description: Project Valkyria permission compatibility alias.
+    default: true
+    children:
+      miraauctionhouse.buy: true
+  valkyriaauctionhouse.search:
+    description: Project Valkyria permission compatibility alias.
+    default: op
+    children:
+      miraauctionhouse.search: true
+  valkyriaauctionhouse.admin:
+    description: Project Valkyria permission compatibility alias.
+    default: op
+    children:
+      miraauctionhouse.admin: true
+  valkyriaauctionhouse.noexpiry:
+    description: Project Valkyria permission compatibility alias.
+    default: op
+    children:
+      miraauctionhouse.noexpiry: true
