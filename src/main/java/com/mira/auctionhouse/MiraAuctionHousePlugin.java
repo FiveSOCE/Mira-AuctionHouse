@@ -13,7 +13,7 @@ import org.bukkit.command.PluginCommand;
 import org.bukkit.plugin.RegisteredServiceProvider;
 import org.bukkit.plugin.java.JavaPlugin;
 
-public final class MiraAuctionHousePlugin extends JavaPlugin {
+public class MiraAuctionHousePlugin extends JavaPlugin {
     private static final LegacyComponentSerializer LEGACY = LegacyComponentSerializer.legacyAmpersand();
     private static final String CHAT_PREFIX = "&5&lMira &8>> &r";
 
@@ -24,6 +24,7 @@ public final class MiraAuctionHousePlugin extends JavaPlugin {
 
     @Override
     public void onEnable() {
+        ValkyriaDataMigration.migrate(this, "MiraAuctionHouse");
         saveDefaultConfig();
         if (!setupEconomy()) {
             getLogger().severe("Vault economy provider not found. MiraAuctionHouse cannot start.");
@@ -45,7 +46,7 @@ public final class MiraAuctionHousePlugin extends JavaPlugin {
 
         long period = Math.max(20L, getConfig().getLong("expiry-check-seconds", 60L) * 20L);
         getServer().getScheduler().runTaskTimer(this, auctions::expireNow, period, period);
-        getLogger().info("MiraAuctionHouse v" + getPluginMeta().getVersion() + " enabled with windowed market price analytics and placeholders.");
+        getLogger().info("ValkyriaAuctionHouse v" + getPluginMeta().getVersion() + " enabled with windowed market price analytics and placeholders.");
     }
 
     public void reloadAll() { reloadConfig(); auctions.reload(); }
