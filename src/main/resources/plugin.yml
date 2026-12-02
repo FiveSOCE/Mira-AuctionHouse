@@ -1,15 +1,16 @@
-name: MiraAuctionHouse
+name: ValkyriaAuctionHouse
+provides: [MiraAuctionHouse]
 version: 0.1.6
-main: com.mira.auctionhouse.MiraAuctionHousePlugin
+main: com.valkyria.auctionhouse.ValkyriaAuctionHousePlugin
 api-version: '1.21'
 authors: [FiveS]
-description: Fixed-price player auction house for the Mira plugin ecosystem.
+description: Fixed-price player auction house for Project Valkyria.
 depend: [Vault]
 softdepend: [PlaceholderAPI, MiraCosmetics]
 
 commands:
   auctionhouse:
-    description: Open and manage the Mira Auction House.
+    description: Open and manage the Valkyria Auction House.
     aliases: [ah, auction]
     usage: /ah [sell|my|claim|history|search|admin|reload]
 
