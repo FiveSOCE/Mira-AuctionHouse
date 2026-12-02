@@ -7,9 +7,9 @@ MiraAuctionHouse is the fixed-price player marketplace for the Mira Paper server
 | Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
 | **Paper 1.18.2** | 17 | `MiraAuctionHouse_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Valkyria-AuctionHouse/releases/download/dev-1.18.2/MiraAuctionHouse_1.18.2.jar) |
-| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaAuctionHouse_1.21.11-26.3.jar` | [Modern release — awaiting verification](https://github.com/FiveSOCE/Valkyria-AuctionHouse/releases) |
+| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaAuctionHouse_1.21.11-26.3.jar` | [Download modern ValkyriaAuctionHouse JAR](https://github.com/FiveSOCE/Valkyria-AuctionHouse/releases/download/valkyria-modern-1.21.11-26.3/ValkyriaAuctionHouse_1.21.11-26.3.jar) |
 
-**Build status:** ValkyriaAuctionHouse modern build is pending CI and a verified release asset; Paper 26.3 in-game compatibility remains unverified. Legacy 1.18.2 Mira JARs are unchanged.
+**Build status:** ValkyriaAuctionHouse passed the configured modern compilation jobs and its renamed release asset was downloaded and verified in CI. In-game testing remains outstanding.
 
 **Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
