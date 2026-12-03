@@ -7,9 +7,9 @@ MiraAuctionHouse is the fixed-price player marketplace for the Mira Paper server
 | Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
 | **Paper 1.18.2** | 17 | `MiraAuctionHouse_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Valkyria-AuctionHouse/releases/download/dev-1.18.2/MiraAuctionHouse_1.18.2.jar) |
-| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaAuctionHouse_1.21.11-26.3.jar` | [Download modern ValkyriaAuctionHouse JAR](https://github.com/FiveSOCE/Valkyria-AuctionHouse/releases/download/valkyria-modern-1.21.11-26.3/ValkyriaAuctionHouse_1.21.11-26.3.jar) |
+| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaAuctionHouse_1.21.11-26.3.jar` | [Download modern JAR](https://github.com/FiveSOCE/Valkyria-AuctionHouse/releases/download/valkyria-modern-1.21.11-26.3/ValkyriaAuctionHouse_1.21.11-26.3.jar) |
 
-**Build status:** ValkyriaAuctionHouse passed the configured modern compilation jobs and its renamed release asset was downloaded and verified in CI. In-game testing remains outstanding.
+**Build status:** Modern build passed ([CI run 47095342743](https://github.com/FiveSOCE/Valkyria-AuctionHouse/actions/runs/47095342743), source `eccd879`). Published JAR SHA-256: `4edf851dacb581d980fe2fcc94ad6cc762a7dafb2fad880e1b408cde15c9b8dc`. Live integration testing remains outstanding.
 
 **Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
@@ -91,3 +91,9 @@ MiraCosmetics audio follows the actioning-player rule: listing creation plays on
 ## Actioning-Player Audio Hotfix (0.1.5)
 
 Auction House transaction sounds are now strictly scoped to the player who initiated the call. Seller sale-notification chat remains intact, but the buyer's purchase no longer triggers audio for the seller.
+
+## Seasons integration (modern build)
+
+Clears active listings and pending item claims; historical market records retained.
+
+Use only on a disposable staging server until full integration testing passes.
