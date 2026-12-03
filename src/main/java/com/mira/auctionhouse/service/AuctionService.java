@@ -269,6 +269,12 @@ public final class AuctionService {
         while (history.size() > max) history.remove(0);
     }
 
+    public synchronized void resetSeasonalListings() {
+        listings.clear();
+        claims.clear();
+        save();
+    }
+
     private synchronized void save() {
         YamlConfiguration yaml = new YamlConfiguration();
         for (AuctionListing listing : listings.values()) {

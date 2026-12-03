@@ -62,4 +62,14 @@ public class MiraAuctionHousePlugin extends JavaPlugin {
         economy = provider.getProvider();
         return economy != null;
     }
+
+    public void validateSeasonReset(String target, String season) {
+        if (!"AUCTION_HOUSE".equals(target) || season == null || !season.matches("[A-Za-z0-9_-]{1,48}") || !org.bukkit.Bukkit.isPrimaryThread() || !org.bukkit.Bukkit.getOnlinePlayers().isEmpty() || auctions == null)
+            throw new IllegalStateException("Invalid seasonal reset or active players");
+    }
+
+    public void resetSeasonData(String target, String season) throws Exception {
+        validateSeasonReset(target, season);
+        auctions.resetSeasonalListings();
+    }
 }
